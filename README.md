@@ -1,8 +1,10 @@
+[![Leonardo Cortez — Acessar portfólio profissional](assets/portfolio-banner.svg)](https://cortezrj.github.io/)
+
 # Leonardo Cortez
 
 **IT Infrastructure Coordinator | Cloud · Security · IT Operations · Engineering**
 
-Rio de Janeiro, Brasil · [Portfólio](https://cortezrj.github.io/) · [LinkedIn](https://www.linkedin.com/in/leonardo-cortez-0abb0a53/) · [E-mail](mailto:leonardocortez@gmail.com)
+Rio de Janeiro, Brasil · **[Visite meu portfólio profissional](https://cortezrj.github.io/)** · [LinkedIn](https://www.linkedin.com/in/leonardo-cortez-0abb0a53/) · [E-mail](mailto:leonardocortez@gmail.com)
 
 ## Sobre mim
 
